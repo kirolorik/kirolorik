@@ -1,4 +1,4 @@
-// Kirolorik · i18n.js · v1.4 · 2026-11-07 · texto «Mantener sesión iniciada» · (v1.3 · 2026-10-31 · ayuda en el aviso de «sin conexión» (posible bloqueo del operador) · (v1.2 · textos de «sin conexión» · v1.1 · 2026-05-22)
+// Kirolorik · i18n.js · v1.5 · 2026-12-13 · email de contacto info@kirolorik.app · (v1.4 · 2026-11-07) · texto «Mantener sesión iniciada» · (v1.3 · 2026-10-31 · ayuda en el aviso de «sin conexión» (posible bloqueo del operador) · (v1.2 · textos de «sin conexión» · v1.1 · 2026-05-22)
 // Sistema de traducciones centralizado.
 // Añadir un idioma nuevo = añadir un bloque más en I18N.
 // Uso: t('key') → string en el idioma activo (var lang debe existir globalmente)
@@ -74,7 +74,7 @@ var I18N = {
     'prof.enviar_enlace':      'Enviar enlace ⚽',
     'prof.volver':             '← Volver',
     'prof.olvide':             '¿Olvidaste tu contraseña?',
-    'prof.registrar_club':     '¿Quieres registrar tu club? kirolorik.info@gmail.com',
+    'prof.registrar_club':     '¿Quieres registrar tu club? info@kirolorik.app',
     'prof.error_campos':       'Rellena email y contraseña',
     'prof.placeholder_email':  'correo@ejemplo.com',
     'prof.check_correo':       'Revisa tu correo',
@@ -166,7 +166,7 @@ var I18N = {
     'prof.enviar_enlace':      'Esteka bidali ⚽',
     'prof.volver':             '← Itzuli',
     'prof.olvide':             'Pasahitza ahaztu duzu?',
-    'prof.registrar_club':     'Zure kluba erregistratu nahi duzu? kirolorik.info@gmail.com',
+    'prof.registrar_club':     'Zure kluba erregistratu nahi duzu? info@kirolorik.app',
     'prof.error_campos':       'Bete email eta pasahitza',
     'prof.placeholder_email':  'helbidea@adibidea.com',
     'prof.check_correo':       'Egiaztatu zure posta',

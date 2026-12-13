@@ -1,13 +1,14 @@
 <!--
 Proyecto: Kirolorik
 Archivo: pages/anunciantes.html
-Versión: v2.00
-Fecha: 2026-11-15
+Versión: v2.01
+Fecha: 2026-12-13
 Descripción: Zona de anunciantes. Acceso con email y contraseña (recordar sesión, recuperar contraseña). Pestañas: Mis banners (crear y
 editar el contenido mientras no esté publicado, ver estado y métricas, solicitar visibilidad por pueblo y plan, cancelar solicitudes),
 Perfil (datos fiscales y contraseña), Facturas (solo lectura) y Diseño (pedir que Kirolorik diseñe el banner). Las solicitudes quedan
 pendientes de la aprobación de Kirolorik, que fija las fechas según el plan. Usa las tablas de las migraciones 2026-11-08, 2026-11-09 y
 2026-11-11.
+v2.01: el email público de contacto pasa a info@kirolorik.app.
 v2.00: se apoya en zona.js y zona.css para ser igual que la zona de clubes: cabecera con flecha, ficha de la persona, Mi negocio (Gestionar mis banners, Solicitar diseño, Facturas y Datos de empresa, cada una en su pantalla en vez de pestañas), Datos personales (nombre, teléfono, idioma, email, contraseña y avisos), Sesión (última conexión, ayuda y cerrar sesión) y Zona de riesgo (baja de cuenta). Las contraseñas ya no se cambian en Datos de empresa.
 v1.04: cabecera igual que Clubes y Gestionar eventos: flecha de vuelta a la portada y título «Zona de anunciantes» (con el nombre del anunciante debajo); enlace «Volver al inicio» en el acceso.
 v1.03: sesión propia de la zona de anunciantes (kb_anun), independiente de clubes y administración; mensaje de acceso si la cuenta no es de anunciante.
@@ -336,7 +337,7 @@ async function borrarBanner(id){
 function modalSolicitar(bannerId){
   var b=BAN.filter(function(x){return x.id===bannerId})[0]; if(!b) return;
   if(b.estado_contenido!=='aprobado'){ toast('El banner debe estar aprobado para solicitar su visibilidad',true); return; }
-  if(!PLANES.length){ abrirModal('Solicitar visibilidad','<div class="empty-slot">Ahora mismo no hay planes disponibles. Escríbenos a kirolorik.info@gmail.com.</div>'); return; }
+  if(!PLANES.length){ abrirModal('Solicitar visibilidad','<div class="empty-slot">Ahora mismo no hay planes disponibles. Escríbenos a info@kirolorik.app.</div>'); return; }
   var yaPedidos={}; COL.forEach(function(c){ if(c.banner_id===b.id&&['revision','pendiente_pago','confirmada','pausada'].indexOf(c.estado)>=0&&c.municipio_id) yaPedidos[c.municipio_id]=true; });
   var pueblos=MUN.map(function(m){
     var h=HUECOS[m.id], ya=yaPedidos[m.id];
@@ -489,14 +490,14 @@ KBZ.iniciar({
   zona:'anun', grupo:'kb_anun', inicio:'/pages/anunciantes.html', titulo:'Zona de anunciantes', sb:SB_URL, key:SB_KEY,
   permiso:function(ro){ return !!ro.anunciante; },
   sinPermisoTitulo:'Esta cuenta no es de un anunciante',
-  sinPermiso:'Esta zona es solo para anunciantes y tu cuenta no está vinculada a ningún negocio. Si gestionas un club, entra en <a href="/pages/clubes.html">la zona de clubes</a>. Si eres anunciante, escríbenos a <a href="mailto:kirolorik.info@gmail.com">kirolorik.info@gmail.com</a>.',
+  sinPermiso:'Esta zona es solo para anunciantes y tu cuenta no está vinculada a ningún negocio. Si gestionas un club, entra en <a href="/pages/clubes.html">la zona de clubes</a>. Si eres anunciante, escríbenos a <a href="mailto:info@kirolorik.app">info@kirolorik.app</a>.',
   textoBaja:'Al solicitar la eliminación, tu cuenta se desactivará durante 30 días y perderás el acceso a tu negocio. Las facturas se conservan por obligación legal. Pasado ese plazo, tus datos personales se borrarán.',
   avisoBaja:'Si eres la única persona con acceso a tu negocio, sus banners se pausarán.',
   alEntrar:function(ctx){ entrar(); }
 });
 </script>
 
-<div id="verTag" style="position:fixed;right:6px;bottom:3px;z-index:9999;font:10px/1 monospace;color:#888;opacity:.65;pointer-events:none">anunciantes v2.00</div>
+<div id="verTag" style="position:fixed;right:6px;bottom:3px;z-index:9999;font:10px/1 monospace;color:#888;opacity:.65;pointer-events:none">anunciantes v2.01</div>
 <script>(function(){var el=document.getElementById("verTag");try{if(window.caches)caches.keys().then(function(k){var s=k.filter(function(n){return n.indexOf("kirolorik")===0});if(s.length)el.textContent+=" · "+s.map(function(n){return n.replace("kirolorik-","#")}).join(",")}).catch(function(){})}catch(e){}})();</script>
 </body>
 </html>

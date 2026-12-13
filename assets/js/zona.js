@@ -1,4 +1,4 @@
-/* Kirolorik · zona.js · v1.00 · 2026-11-15
+/* Kirolorik · zona.js · v1.01 · 2026-12-13 · email de contacto info@kirolorik.app (v1.00 · 2026-11-15)
    Parte común de las zonas privadas (clubes y anunciantes): inicio de sesión y recuperación de contraseña, sesión que se renueva sola,
    comprobación del rol (mis_roles), cabecera con flecha y título, ficha de la persona, Datos personales (nombre, teléfono, idioma,
    email, contraseña y avisos por correo), Sesión (última conexión, ayuda y cerrar sesión), Zona de riesgo (baja de cuenta) y pantallas
@@ -73,7 +73,7 @@ var KBZ=(function(){
     +    '<div class="z-err" id="z-login-err"></div>'
     +    '<button class="z-btn" id="z-login-btn" data-z="login">Entrar</button>'
     +    '<button class="z-link" data-z="rec-mostrar">¿Has olvidado la contraseña?</button>'
-    +    '<div class="z-nota">¿Aún no tienes acceso? Escríbenos a <a href="mailto:kirolorik.info@gmail.com">kirolorik.info@gmail.com</a></div>'
+    +    '<div class="z-nota">¿Aún no tienes acceso? Escríbenos a <a href="mailto:info@kirolorik.app">info@kirolorik.app</a></div>'
     +    '<div class="z-nota"><a href="/">← Volver al inicio</a></div>'
     +  '</div></div>'
     +'<div id="z-p-rec" style="display:none;flex-direction:column;align-items:center;gap:14px;width:100%">'

@@ -1,4 +1,4 @@
-// Kirolorik · Euskera
+// Kirolorik · eus.js · v0.01 · 2026-12-13 · textos en euskera; email de contacto info@kirolorik.app
 window.KIRO_L = window.KIRO_L || {};
 window.KIRO_L.eus = {
   // Días y meses
@@ -37,7 +37,7 @@ window.KIRO_L.eus = {
   // Banner / Publicidad
   espacioPub: 'Publizitate gunea',
   adNombre: 'Zure negozioa hemen?',
-  adDesc: 'kirolorik.info@gmail.com',
+  adDesc: 'info@kirolorik.app',
   contactar: 'Kontaktatu',
 
   // Footer legal  
@@ -59,7 +59,7 @@ window.KIRO_L.eus = {
   emailPlaceholder: 'posta@adibidea.com',
   passPlaceholder: '••••••••',
   olvidastePass: 'Pasahitza ahaztu duzu?',
-  registroContacto: 'Zure kluba erregistratu? kirolorik.info@gmail.com',
+  registroContacto: 'Zure kluba erregistratu? info@kirolorik.app',
   recuperarPass: 'Pasahitza berreskuratu',
   enviarEnlace: 'Esteka bidali ⚽',
   volver: 'Itzuli',

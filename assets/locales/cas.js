@@ -1,4 +1,4 @@
-// Kirolorik · Castellano
+// Kirolorik · cas.js · v0.01 · 2026-12-13 · textos en castellano; email de contacto info@kirolorik.app
 window.KIRO_L = window.KIRO_L || {};
 window.KIRO_L.cas = {
   // Días y meses
@@ -41,7 +41,7 @@ window.KIRO_L.cas = {
   // Banner / Publicidad
   espacioPub: 'Espacio publicitario',
   adNombre: '¿Tu negocio aquí?',
-  adDesc: 'kirolorik.info@gmail.com',
+  adDesc: 'info@kirolorik.app',
   contactar: 'Contactar',
 
   // Footer legal
@@ -67,7 +67,7 @@ window.KIRO_L.cas = {
   emailPlaceholder: 'correo@ejemplo.com',
   passPlaceholder: '••••••••',
   olvidastePass: '¿Olvidaste tu contraseña?',
-  registroContacto: '¿Quieres registrar tu club? kirolorik.info@gmail.com',
+  registroContacto: '¿Quieres registrar tu club? info@kirolorik.app',
   recuperarPass: 'Recuperar contraseña',
   enviarEnlace: 'Enviar enlace ⚽',
   volver: 'Volver',
