@@ -1,4 +1,4 @@
-/* Kirolorik · zona.js · v1.01 · 2026-12-13 · email de contacto info@kirolorik.app (v1.00 · 2026-11-15)
+/* Kirolorik · zona.js · v1.02 · 2026-12-13 · fila «Contacto» en Sesión con mailto y asunto de la zona (v1.01 · email de contacto info@kirolorik.app; v1.00 · 2026-11-15)
    Parte común de las zonas privadas (clubes y anunciantes): inicio de sesión y recuperación de contraseña, sesión que se renueva sola,
    comprobación del rol (mis_roles), cabecera con flecha y título, ficha de la persona, Datos personales (nombre, teléfono, idioma,
    email, contraseña y avisos por correo), Sesión (última conexión, ayuda y cerrar sesión), Zona de riesgo (baja de cuenta) y pantallas
@@ -213,7 +213,7 @@ var KBZ=(function(){
       +fila('🔑','Contraseña','','Cambiar','abrir:pass')+fila('🔔','Avisos por correo','z-v-avisos','Sí','avisos')
       +'</div></div>';
     var s=$('z-sesion'); if(s) s.innerHTML='<div class="z-sec"><div class="z-sec-title">Sesión</div><div class="z-card">'
-      +fila('🕓','Última conexión','z-v-ultima','—','')+fila('❓','Ayuda','','','ayuda')+fila('🚿','Cerrar sesión','','','salir')+'</div></div>';
+      +fila('🕓','Última conexión','z-v-ultima','—','')+fila('❓','Ayuda','','','ayuda')+fila('✉️','Contacto','','info@kirolorik.app','contacto')+fila('🚿','Cerrar sesión','','','salir')+'</div></div>';
     var r=$('z-riesgo'); if(r) r.innerHTML='<div class="z-sec" style="margin-top:8px"><div class="z-sec-title">Zona de riesgo</div><div class="z-danger">'
       +'<div class="z-danger-title">Eliminar perfil</div><div class="z-danger-txt">'+(C.textoBaja||'Al solicitar la eliminación, tu perfil se desactivará durante 30 días. Pasado ese plazo, todos tus datos se borrarán permanentemente.')+'</div>'
       +'<button class="z-btn-danger" data-z="abrir:baja">Solicitar eliminación de cuenta</button></div></div>';
@@ -328,6 +328,7 @@ var KBZ=(function(){
       else if(k==='np-guardar') npGuardar();
       else if(k==='salir') salir();
       else if(k==='ayuda') W.location.href=C.ayuda||'/pages/faq.html';
+      else if(k==='contacto') W.location.href='mailto:info@kirolorik.app?subject='+encodeURIComponent('Kirolorik · '+(C.titulo||'Zona privada'));
       else if(k==='ir') W.location.href=arg;
       else if(k==='nombre-guardar'){ var n=val('z-i-nombre'); guardar({nombre:n||null},'nombre','Nombre guardado'); }
       else if(k==='tel-guardar'){
