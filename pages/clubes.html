@@ -1,4 +1,4 @@
-<!-- Kirolorik · clubes.html · v4.01 · 2026-12-13 · email de contacto info@kirolorik.app; (v4.00 · 2026-11-15) · se apoya en zona.js y zona.css (cabecera, acceso, Datos personales con nombre, teléfono, idioma, email, contraseña y avisos, Sesión con última conexión y ayuda, Zona de riesgo) para ser igual que la zona de anunciantes; (v3.02 · 2026-11-14 · Gestionar mis clubes en su propia pantalla) -->
+<!-- Kirolorik · clubes.html · v4.02 · 2026-12-16 · tipografías alojadas en el propio sitio (assets/css/fonts.css), sin Google Fonts; aviso legal en el acceso y enlaces al pie · (v4.01 · 2026-12-13 · email de contacto info@kirolorik.app; (v4.00 · 2026-11-15) · se apoya en zona.js y zona.css (cabecera, acceso, Datos personales con nombre, teléfono, idioma, email, contraseña y avisos, Sesión con última conexión y ayuda, Zona de riesgo) para ser igual que la zona de anunciantes; (v3.02 · 2026-11-14 · Gestionar mis clubes en su propia pantalla) -->
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#1a6bff">
 <title>Kirolorik · Zona de clubes</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/fonts.css">
 <link rel="stylesheet" href="/assets/css/zona.css">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -532,7 +532,7 @@ KBZ.iniciar({
   }
 });
 </script>
-<div id="verTag" style="position:fixed;right:6px;bottom:3px;z-index:9999;font:10px/1 monospace;color:#888;opacity:.65;pointer-events:none">clubes v4.01</div>
+<div id="verTag" style="position:fixed;right:6px;bottom:3px;z-index:9999;font:10px/1 monospace;color:#888;opacity:.65;pointer-events:none">clubes v4.02</div>
 <script>(function(){var el=document.getElementById("verTag");try{if(window.caches)caches.keys().then(function(k){var s=k.filter(function(n){return n.indexOf("kirolorik")===0});if(s.length)el.textContent+=" \u00b7 "+s.map(function(n){return n.replace("kirolorik-","#")}).join(",")}).catch(function(){})}catch(e){}})();</script>
 </body>
 </html>

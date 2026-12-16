@@ -1,4 +1,4 @@
-<!-- Kirolorik · tarifas.html · v1.5 · 2026-12-13 · email de contacto info@kirolorik.app · (v1.4 · 2026-10-16 · etiqueta de versión visible) -->
+<!-- Kirolorik · tarifas.html · v1.6 · 2026-12-16 · tipografías alojadas en el propio sitio (assets/css/fonts.css), sin Google Fonts; enlaces legales al pie · (v1.5 · 2026-12-13 · email de contacto info@kirolorik.app · (v1.4 · 2026-10-16 · etiqueta de versión visible) -->
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#1a6bff">
 <meta name="description" content="Tarifas publicitarias de Kirolorik — Llega a las familias deportistas de tu municipio cada fin de semana.">
 <title>Kirolorik · Publicidad local</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/fonts.css">
 <link rel="stylesheet" href="/assets/css/style.css">
 <style>
 body{background:var(--bg);margin:0}
@@ -212,7 +212,8 @@ async function cargarTarifas(){
 
 cargarTarifas();
 </script>
-<div id="verTag" style="position:fixed;right:6px;bottom:3px;z-index:9999;font:10px/1 monospace;color:#888;opacity:.65;pointer-events:none">tarifas v1.5</div>
+<div class="pie-legal" style="text-align:center;font-size:12px;line-height:1.8;margin:24px 16px 56px;color:#667"><a href="/pages/legal.html#quienes" style="color:inherit">Aviso legal</a> · <a href="/pages/legal.html#privacidad" style="color:inherit">Privacidad</a> · <a href="/pages/legal.html#cookies" style="color:inherit">Cookies</a> · <a href="/pages/legal.html#terminos" style="color:inherit">Términos</a></div>
+<div id="verTag" style="position:fixed;right:6px;bottom:3px;z-index:9999;font:10px/1 monospace;color:#888;opacity:.65;pointer-events:none">tarifas v1.6</div>
 <script>(function(){var el=document.getElementById("verTag");try{if(window.caches)caches.keys().then(function(k){var s=k.filter(function(n){return n.indexOf("kirolorik")===0});if(s.length)el.textContent+=" \u00b7 "+s.map(function(n){return n.replace("kirolorik-","#")}).join(",")}).catch(function(){})}catch(e){}})();</script>
 </body>
 </html>
