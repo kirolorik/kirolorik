@@ -1,4 +1,4 @@
-<!-- Kirolorik · legal.html · v1.12 · 2026-12-13 · email de contacto info@kirolorik.app · (v1.11 · 2026-10-16 · etiqueta de versión visible) -->
+<!-- Kirolorik · legal.html · v1.13 · 2026-12-16 · tipografías alojadas en el propio sitio (assets/css/fonts.css), sin Google Fonts · (v1.12 · 2026-12-13 · email de contacto info@kirolorik.app · (v1.11 · 2026-10-16 · etiqueta de versión visible) -->
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -9,7 +9,7 @@
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://kirolorik.app/pages/legal.html">
 <title>Kirolorik · Legal</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/fonts.css">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -186,7 +186,7 @@ const hash = window.location.hash.replace('#', '');
 const valid = TABS.find(t => t.id === hash);
 showTab(valid ? hash : 'quienes');
 </script>
-<div id="verTag" style="position:fixed;right:6px;bottom:3px;z-index:9999;font:10px/1 monospace;color:#888;opacity:.65;pointer-events:none">legal v1.12</div>
+<div id="verTag" style="position:fixed;right:6px;bottom:3px;z-index:9999;font:10px/1 monospace;color:#888;opacity:.65;pointer-events:none">legal v1.13</div>
 <script>(function(){var el=document.getElementById("verTag");try{if(window.caches)caches.keys().then(function(k){var s=k.filter(function(n){return n.indexOf("kirolorik")===0});if(s.length)el.textContent+=" \u00b7 "+s.map(function(n){return n.replace("kirolorik-","#")}).join(",")}).catch(function(){})}catch(e){}})();</script>
 </body>
 </html>

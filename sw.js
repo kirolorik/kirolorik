@@ -1,9 +1,9 @@
-/* Kirolorik · sw.js · v18 · 2026-12-13 · sube la caché para servir zona.js con la fila Contacto; (v17 · sube la caché para servir el nuevo email de contacto; (v16 · 2026-11-15) · zonas de clubes y anunciantes con la misma estructura (zona.js, zona.css); (v15 · 2026-11-14 · la portada ya no tiene inicio de sesión; zonas de clubes, anunciantes y administración con sesión propia; (v14 · 2026-11-07 · guarda también sesion.js; (v13 · 2026-10-31 · pantalla de «sin conexión» con explicación (posible bloqueo del operador); (v12: guarda también faq.html y legal.html para abrirlas sin red; (v11: espera de red de 1,5 s en vez de 4 s para que la app abra rápido con la web bloqueada; (v10: la portada, el CSS y los scripts quedan guardados al instalar y se sirven si falla la red (bloqueos de IPs en días de partido); cache v10) · cache v12) */
+/* Kirolorik · sw.js · v19 · 2026-12-16 · tipografías propias en caché (fonts.css y 4 woff2); (v18 · 2026-12-13 · sube la caché para servir zona.js con la fila Contacto; (v17 · sube la caché para servir el nuevo email de contacto; (v16 · 2026-11-15) · zonas de clubes y anunciantes con la misma estructura (zona.js, zona.css); (v15 · 2026-11-14 · la portada ya no tiene inicio de sesión; zonas de clubes, anunciantes y administración con sesión propia; (v14 · 2026-11-07 · guarda también sesion.js; (v13 · 2026-10-31 · pantalla de «sin conexión» con explicación (posible bloqueo del operador); (v12: guarda también faq.html y legal.html para abrirlas sin red; (v11: espera de red de 1,5 s en vez de 4 s para que la app abra rápido con la web bloqueada; (v10: la portada, el CSS y los scripts quedan guardados al instalar y se sirven si falla la red (bloqueos de IPs en días de partido); cache v10) · cache v12) */
 
-const CACHE = 'kirolorik-v18';
+const CACHE = 'kirolorik-v19';
 
 // Se guardan al instalar para poder abrir la app sin red
-const PRECACHE = ['/', '/index.html', '/assets/css/style.css', '/assets/js/i18n.js', '/assets/js/sesion.js', '/pages/faq.html', '/pages/legal.html'];
+const PRECACHE = ['/', '/index.html', '/assets/css/style.css', '/assets/css/fonts.css', '/assets/js/i18n.js', '/assets/js/sesion.js', '/pages/faq.html', '/pages/legal.html'];
 
 // Pantalla que se muestra si falla la red y la página pedida no está guardada
 const OFFLINE_HTML = '<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kirolorik</title></head>'
@@ -16,6 +16,10 @@ const OFFLINE_HTML = '<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"
 
 const CACHE_FIRST = [
   '/manifest.json',
+  '/assets/fonts/bebas-latin.woff2',
+  '/assets/fonts/bebas-latin-ext.woff2',
+  '/assets/fonts/dmsans-latin.woff2',
+  '/assets/fonts/dmsans-latin-ext.woff2',
   '/assets/img/logo.png',
   '/assets/img/icon-192.png',
   '/assets/img/icon-512.png'

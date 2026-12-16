@@ -1,8 +1,9 @@
 <!--
 Proyecto: Kirolorik
 Archivo: admin/admin.html
-Versión: v1.23
-Fecha: 2026-11-14
+Versión: v1.24
+Fecha: 2026-12-16
+v1.24: tipografías alojadas en el propio sitio (assets/css/fonts.css), sin Google Fonts.
 Descripción: Panel de control (admin). v1.14: sección de clics en banners (vista banner_clicks_resumen).
 v1.15: los clics pasan a una pestaña propia "Publicidad" (totales + clics por banner); se quitan de Estadísticas.
 v1.16: etiqueta de versión en la esquina inferior derecha.
@@ -23,7 +24,7 @@ v1.19: seguridad. Los botones de usuario ya no llevan el id ni el email dentro d
 <meta name="theme-color" content="#1a6bff">
 <meta name="robots" content="noindex, nofollow">
 <title>Kirolorik · Panel de control</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/fonts.css">
 <link rel="stylesheet" href="/assets/css/style.css">
 <style>
 .tabs{display:flex;gap:0;border-bottom:2px solid var(--border);margin-bottom:20px;flex-shrink:0}
@@ -531,7 +532,7 @@ if(savedToken&&savedUser){
 }
 </script>
 
-<div id="verTag" style="position:fixed;right:6px;bottom:3px;z-index:9999;font:10px/1 monospace;color:#888;opacity:.65;pointer-events:none">admin v1.23</div>
+<div id="verTag" style="position:fixed;right:6px;bottom:3px;z-index:9999;font:10px/1 monospace;color:#888;opacity:.65;pointer-events:none">admin v1.24</div>
 <script>(function(){var el=document.getElementById("verTag");try{if(window.caches)caches.keys().then(function(k){var s=k.filter(function(n){return n.indexOf("kirolorik")===0});if(s.length)el.textContent+=" \u00b7 "+s.map(function(n){return n.replace("kirolorik-","#")}).join(",")}).catch(function(){})}catch(e){}})();</script>
 </body>
 </html>
