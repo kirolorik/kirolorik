@@ -1,4 +1,4 @@
-/* Kirolorik · zona.css · v1.00 · 2026-11-15
+/* Kirolorik · zona.css · v1.01 · 2026-12-16 · estilo de los enlaces legales (v1.00 · 2026-11-15)
    Estilos comunes de las zonas privadas (clubes y anunciantes): cabecera con flecha, ficha de la persona, secciones con filas,
    modales, tarjeta de zona de riesgo y pantalla de acceso. Todo con prefijo z- para no chocar con los estilos de cada página.
    Lo usa assets/js/zona.js. */
@@ -72,6 +72,8 @@
 .z-caja{width:100%;max-width:320px;display:flex;flex-direction:column;gap:12px;margin-top:8px;text-align:left}
 .z-nota{font-size:12px;color:var(--muted);text-align:center;line-height:1.5}
 .z-nota a{color:var(--accent)}
+.z-legal{font-size:12px;color:var(--muted);text-align:center;line-height:1.8;margin:18px 0 8px}
+.z-legal a{color:var(--muted);text-decoration:underline}
 .z-ico{font-size:48px}
 .z-acc-title{font-size:18px;font-weight:700;color:var(--text)}
 .z-acc-txt{font-size:13px;color:var(--muted);line-height:1.6;max-width:340px}
