@@ -85,6 +85,7 @@ var I18N = {
     'ad.contactar':            'Contactar',
 
     // —— Footer legal ——
+    'footer.aviso':            'Aviso legal',
     'footer.privacidad':       'Privacidad',
     'footer.cookies':          'Cookies',
     'footer.rgpd':             'RGPD',
@@ -177,6 +178,7 @@ var I18N = {
     'ad.contactar':            'Harremanetan jarri',
 
     // —— Footer legal ——
+    'footer.aviso':            'Lege oharra',
     'footer.privacidad':       'Pribatutasuna',
     'footer.cookies':          'Cookieak',
     'footer.rgpd':             'DBEO',

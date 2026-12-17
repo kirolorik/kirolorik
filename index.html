@@ -1,8 +1,9 @@
 <!--
 Proyecto: Kirolorik
 Archivo: index.html
-Versión: v6.52
-Fecha: 2026-12-16
+Versión: v6.53
+Fecha: 2026-12-17
+v6.53: el pie enlaza a las páginas legales propias (Aviso legal, Privacidad, Términos); se quitan «Cookies» y «RGPD», que ahora van dentro de Privacidad.
 v6.52: tipografías alojadas en el propio sitio (assets/css/fonts.css), sin Google Fonts.
 Descripción: Parrilla principal. v6.27: el botón del banner abre webs externas en pestaña nueva
 (los mailto: y tel: no) y registra cada clic en la tabla banner_clicks de Supabase.
@@ -269,10 +270,9 @@ body{background:var(--surface)}
   <div class="legal-footer">
     <a href="/pages/legal.html#quienes">Kirolorik</a>
     <a href="/pages/faq.html">FAQ</a>
-    <a href="/pages/legal.html#privacidad" data-i18n="footer.privacidad">Privacidad</a>
-    <a href="/pages/legal.html#cookies" data-i18n="footer.cookies">Cookies</a>
-    <a href="/pages/legal.html#rgpd" data-i18n="footer.rgpd">RGPD</a>
-    <a href="/pages/legal.html#terminos" data-i18n="footer.terminos">Términos</a>
+    <a href="/pages/aviso-legal.html" data-i18n="footer.aviso">Aviso legal</a>
+    <a href="/pages/privacidad.html" data-i18n="footer.privacidad">Privacidad</a>
+    <a href="/pages/terminos.html" data-i18n="footer.terminos">Términos</a>
     <a href="/pages/legal.html#publicidad" data-i18n="footer.publicidad">Publicidad</a>
     <a href="/pages/clubes.html">Clubes</a>
     <a href="/pages/anunciantes.html">Anunciantes</a>
@@ -802,7 +802,7 @@ try{if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js')}c
 // ANALYTICS PROPIOS — registro de visita anónima a la parrilla
 try{if(!KBS.sinEstadisticas())fetch(SB+'/rest/v1/analitica_visitas',{method:'POST',headers:{'apikey':SK,'Authorization':'Bearer '+SK,'Content-Type':'application/json'},body:JSON.stringify({})}).catch(function(){});}catch(e){}
 </script>
-<div id="verTag" style="position:fixed;right:6px;bottom:3px;z-index:9999;font:10px/1 monospace;color:#888;opacity:.65;pointer-events:none">index v6.52</div>
+<div id="verTag" style="position:fixed;right:6px;bottom:3px;z-index:9999;font:10px/1 monospace;color:#888;opacity:.65;pointer-events:none">index v6.53</div>
 <script>(function(){var el=document.getElementById("verTag");try{if(window.caches)caches.keys().then(function(k){var s=k.filter(function(n){return n.indexOf("kirolorik")===0});if(s.length)el.textContent+=" \u00b7 "+s.map(function(n){return n.replace("kirolorik-","#")}).join(",")}).catch(function(){})}catch(e){}})();</script>
 </body>
 </html>
