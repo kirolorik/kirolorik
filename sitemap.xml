@@ -19,4 +19,22 @@
     <priority>0.3</priority>
   </url>
 
+  <url>
+    <loc>https://kirolorik.app/pages/aviso-legal.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://kirolorik.app/pages/privacidad.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://kirolorik.app/pages/terminos.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
 </urlset>

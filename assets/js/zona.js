@@ -1,4 +1,4 @@
-/* Kirolorik · zona.js · v1.03 · 2026-12-16 · enlaces legales (aviso, privacidad, cookies, términos) en el acceso y al pie de la zona (v1.02 · 2026-12-13 · fila «Contacto» en Sesión con mailto y asunto de la zona (v1.01 · email de contacto info@kirolorik.app; v1.00 · 2026-11-15)
+/* Kirolorik · zona.js · v1.04 · 2026-12-17 · los enlaces legales apuntan a las páginas propias (aviso-legal, privacidad, terminos) · (v1.03 · 2026-12-16 · enlaces legales (aviso, privacidad, cookies, términos) en el acceso y al pie de la zona (v1.02 · 2026-12-13 · fila «Contacto» en Sesión con mailto y asunto de la zona (v1.01 · email de contacto info@kirolorik.app; v1.00 · 2026-11-15)
    Parte común de las zonas privadas (clubes y anunciantes): inicio de sesión y recuperación de contraseña, sesión que se renueva sola,
    comprobación del rol (mis_roles), cabecera con flecha y título, ficha de la persona, Datos personales (nombre, teléfono, idioma,
    email, contraseña y avisos por correo), Sesión (última conexión, ayuda y cerrar sesión), Zona de riesgo (baja de cuenta) y pantallas
@@ -74,7 +74,7 @@ var KBZ=(function(){
     +    '<button class="z-btn" id="z-login-btn" data-z="login">Entrar</button>'
     +    '<button class="z-link" data-z="rec-mostrar">¿Has olvidado la contraseña?</button>'
     +    '<div class="z-nota">¿Aún no tienes acceso? Escríbenos a <a href="mailto:info@kirolorik.app">info@kirolorik.app</a></div>'
-    +    '<div class="z-nota">Al entrar aceptas los <a href="/pages/legal.html#terminos">términos de uso</a> y la <a href="/pages/legal.html#privacidad">política de privacidad</a>.</div>'
+    +    '<div class="z-nota">Al entrar aceptas los <a href="/pages/terminos.html">términos de uso</a> y la <a href="/pages/privacidad.html">política de privacidad</a>.</div>'
     +    '<div class="z-nota"><a href="/">← Volver al inicio</a></div>'
     +  '</div></div>'
     +'<div id="z-p-rec" style="display:none;flex-direction:column;align-items:center;gap:14px;width:100%">'
@@ -218,7 +218,7 @@ var KBZ=(function(){
     var r=$('z-riesgo'); if(r) r.innerHTML='<div class="z-sec" style="margin-top:8px"><div class="z-sec-title">Zona de riesgo</div><div class="z-danger">'
       +'<div class="z-danger-title">Eliminar perfil</div><div class="z-danger-txt">'+(C.textoBaja||'Al solicitar la eliminación, tu perfil se desactivará durante 30 días. Pasado ese plazo, todos tus datos se borrarán permanentemente.')+'</div>'
       +'<button class="z-btn-danger" data-z="abrir:baja">Solicitar eliminación de cuenta</button></div></div>'
-      +'<div class="z-legal"><a href="/pages/legal.html#quienes">Aviso legal</a> · <a href="/pages/legal.html#privacidad">Privacidad</a> · <a href="/pages/legal.html#cookies">Cookies</a> · <a href="/pages/legal.html#terminos">Términos</a></div>';
+      +'<div class="z-legal"><a href="/pages/aviso-legal.html">Aviso legal</a> · <a href="/pages/privacidad.html">Privacidad</a> · <a href="/pages/terminos.html">Términos</a></div>';
     if(!$('z-modales')){
       var m=D.createElement('div'); m.id='z-modales';
       m.innerHTML=
